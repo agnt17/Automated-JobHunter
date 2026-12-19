@@ -1,0 +1,9 @@
+# Target companies to crawl (populated in Phase 1).
+# Example:
+# companies:
+#   - name: Example Corp
+#     domain: example.com
+#     ats: greenhouse
+#     slug: examplecorp
+#     careers_url: https://boards.greenhouse.io/examplecorp
+companies: []
